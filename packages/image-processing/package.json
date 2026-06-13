@@ -3,6 +3,10 @@
   "version": "0.5.0-build",
   "description": "Set of image processing functions used in Velocity Foundation projects",
   "repository": "https://github.com/velocitycareerlabs/velocitycore",
+  "homepage": "https://github.com/velocitycareerlabs/velocitycore#readme",
+  "bugs": {
+    "url": "https://github.com/velocitycareerlabs/velocitycore/issues"
+  },
   "main": "index.js",
   "publishConfig": {
     "access": "public"
